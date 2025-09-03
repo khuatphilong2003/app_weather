@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/SF-Pro-Display-Regular.otf",
+      "sha1": "baf54816fed059092dca3c903b6a0daad4a16c27"
+    },
+    {
+      "path": "src/assets/fonts/SF-Pro-Display-Semibold.otf",
+      "sha1": "8d6aab34050c936a3e24a4e9c5ee5e29a836590b"
+    },
+    {
+      "path": "src/assets/fonts/SF-Pro-Display-Thin.otf",
+      "sha1": "3d45a2e398b92e50880dff61febe2544b35db149"
+    }
+  ]
+}

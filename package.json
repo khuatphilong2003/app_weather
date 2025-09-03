@@ -11,8 +11,24 @@
     "pod": "cd ios && RCT_NEW_ARCH_ENABLED=0 bundle exec pod install && cd .."
   },
   "dependencies": {
+    "@gorhom/bottom-sheet": "4.6.4",
+    "@react-native-community/blur": "^4.4.1",
+    "@react-native-masked-view/masked-view": "^0.3.2",
+    "@react-navigation/bottom-tabs": "^7.4.6",
+    "@react-navigation/elements": "^2.6.3",
+    "@react-navigation/native": "^7.1.17",
+    "@react-navigation/native-stack": "^7.3.25",
+    "@react-navigation/stack": "^7.4.7",
+    "@shopify/react-native-skia": "1.12.4",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "babel-plugin-module-resolver": "^5.0.2",
     "react": "18.3.1",
-    "react-native": "0.77.3"
+    "react-native": "0.77.3",
+    "react-native-gesture-handler": "2.25.0",
+    "react-native-reanimated": "3.16.0",
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-screens": "^4.15.4",
+    "react-native-vector-icons": "^10.3.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
