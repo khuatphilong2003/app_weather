@@ -1,8 +1,8 @@
 import { StyleSheet, Text, View } from "react-native";
 import React from "react";
 import Widget, { WidgetDimensionsProps } from "./base/Widget";
-import { Feather,Fontisto } from "@expo/vector-icons";
-
+import Feather from "react-native-vector-icons/Feather"
+import Fontisto from 'react-native-vector-icons/Fontisto'
 const WindWidget = ({ width, height }: WidgetDimensionsProps) => {
   return (
     <Widget width={width} height={height}>

@@ -1,9 +1,8 @@
 import { StyleSheet, Text, View } from "react-native";
 import React from "react";
 import Widget, { WidgetDimensionsProps } from "./base/Widget";
-import {FontAwesome5} from '@expo/vector-icons';
 import { DEGREE_SYMBOL } from "../../../utils/Constants";
-
+import FontAwesome5 from "react-native-vector-icons/FontAwesome5";
 const FeelsLikeWidget = ({width,height}:WidgetDimensionsProps) => {
   return (
     <Widget width={width} height={height}>

@@ -8,6 +8,7 @@ import {
 import React, {useState} from 'react';
 import {Canvas, Line, LinearGradient, vec} from '@shopify/react-native-skia';
 import {ForecastType} from '#/models/Weather';
+import { useAnimatedStyle, useSharedValue } from 'react-native-reanimated';
 
 interface ForecastControlProps {
   onPress: (forecastType: ForecastType) => void;
@@ -20,6 +21,14 @@ const ForecastControl = ({onPress}: ForecastControlProps) => {
   };
   const spacingX = 32;
   const strokeWidth = 3;
+  const segmentTranslateX = useSharedValue(0);
+  const animatedSegementStyles =  useAnimatedStyle(()=>{
+    return {
+      transform:[{
+        translateX:segmentTranslateX.value
+      }]
+    }
+  })
   return (
     <>
       <View

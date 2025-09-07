@@ -8,6 +8,12 @@ import {
   vec,
 } from '@shopify/react-native-skia';
 import {BlurView} from '@react-native-community/blur';
+import Animated, {
+  interpolate,
+  interpolateColor,
+  useAnimatedStyle,
+} from 'react-native-reanimated';
+import {useForecastSheetPosition} from '#/context/ForecastSheetContext';
 
 interface ForecastSheetBackground {
   width: number;
@@ -23,13 +29,27 @@ const ForecastSheetBackground = ({
   const borderPath = `M 0 ${cornerRadius} A ${cornerRadius} ${cornerRadius} 0 0 1 ${cornerRadius} 0 H ${
     width - cornerRadius
   } A ${cornerRadius} ${cornerRadius} 0 0 1 ${width} ${cornerRadius}`;
+  const AnimatedBlurView = Animated.createAnimatedComponent(BlurView);
+  const animatedPostion = useForecastSheetPosition();
+  const blurViewStyles = useAnimatedStyle(() => {
+    return {
+      backgroundColor: interpolateColor(
+        animatedPostion.value,
+        [0, 0.5],
+        ['transparent', '#422E5A'],
+      ),
+    };
+  });
   return (
-    <BlurView
-      style={{
-        ...StyleSheet.absoluteFillObject,
-        borderRadius: cornerRadius,
-        overflow: 'hidden',
-      }}
+    <AnimatedBlurView
+      style={[
+        {
+          ...StyleSheet.absoluteFillObject,
+          borderRadius: cornerRadius,
+          overflow: 'hidden',
+        },
+        blurViewStyles,
+      ]}
       blurAmount={10}
       blurType="dark">
       <Canvas
@@ -56,7 +76,7 @@ const ForecastSheetBackground = ({
           />
         </Path>
       </Canvas>
-    </BlurView>
+    </AnimatedBlurView>
   );
 };
 

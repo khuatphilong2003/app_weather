@@ -25,7 +25,6 @@ const ForecastScroll = ({
         paddingLeft: 20,
         paddingTop: 20,
         paddingBottom: 10,
-        backgroundColor: 'blue',
       }}>
       <View style={{height: capsuleHeight, flexDirection: 'row', gap: 12}}>
         {forecasts.map((item, index) => (
